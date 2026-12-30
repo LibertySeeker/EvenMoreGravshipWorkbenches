@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+	<!-- With Dubs Bad Hygiene, the compact sink becomes a working basin, like the full-sized one from VFE - Production. -->
+	<Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>Dubs Bad Hygiene</li>
+		</mods>
+		<match Class="PatchOperationSequence">
+			<success>Always</success>
+			<operations>
+				<li Class="PatchOperationAdd">
+					<xpath>/Defs/ThingDef[defName="EMGW_CompactKitchenSinkCabinet"]</xpath>
+					<value>
+						<thingClass>DubsBadHygiene.Building_basin</thingClass>
+					</value>
+				</li>
+				<li Class="PatchOperationAdd">
+					<xpath>/Defs/ThingDef[defName="EMGW_CompactKitchenSinkCabinet"]/researchPrerequisites</xpath>
+					<value>
+						<li>Plumbing</li>
+					</value>
+				</li>
+				<li Class="PatchOperationAdd">
+					<xpath>/Defs/ThingDef[defName="EMGW_CompactKitchenSinkCabinet"]/comps</xpath>
+					<value>
+						<li Class="DubsBadHygiene.CompProperties_Pipe">
+							<mode>Sewage</mode>
+						</li>
+					</value>
+				</li>
+				<li Class="PatchOperationAdd">
+					<xpath>/Defs/ThingDef[defName="EMGW_CompactKitchenSinkCabinet"]/comps</xpath>
+					<value>
+						<li Class="DubsBadHygiene.CompProperties_Blockage"/>
+					</value>
+				</li>
+				<li Class="PatchOperationAdd">
+					<xpath>/Defs/ThingDef[defName="EMGW_CompactKitchenSinkCabinet"]/placeWorkers</xpath>
+					<value>
+						<li>DubsBadHygiene.PlaceWorker_SewageGrid</li>
+					</value>
+				</li>
+				<li Class="PatchOperationAdd">
+					<xpath>/Defs/ThingDef[defName="EMGW_CompactKitchenSinkCabinet"]</xpath>
+					<value>
+						<hasInteractionCell>true</hasInteractionCell>
+					</value>
+				</li>
+				<li Class="PatchOperationAdd">
+					<xpath>/Defs/ThingDef[defName="EMGW_CompactKitchenSinkCabinet"]</xpath>
+					<value>
+						<interactionCellOffset>(0,0,-1)</interactionCellOffset>
+					</value>
+				</li>
+			</operations>
+		</match>
+	</Operation>
+
+</Patch>

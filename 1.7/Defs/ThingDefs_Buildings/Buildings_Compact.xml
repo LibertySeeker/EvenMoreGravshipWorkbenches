@@ -9,7 +9,7 @@
 		<graphicData>
 			<texPath>Things/Building/MU_BasicUpgradesAssembler/MU_BasicUpgradesAssembler</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
-			<drawSize>(2,1.333)</drawSize>
+			<drawSize>(2,1)</drawSize>
 			<damageData>
 				<cornerTL>Damage/Corner</cornerTL>
 				<cornerTR>Damage/Corner</cornerTR>
@@ -33,7 +33,7 @@
 		<surfaceType>Item</surfaceType>
 		<terrainAffordanceNeeded>Substructure</terrainAffordanceNeeded>
 		<hasInteractionCell>true</hasInteractionCell>
-		<interactionCellOffset>(1,0,-1)</interactionCellOffset>
+		<interactionCellOffset>(0,0,-1)</interactionCellOffset>
 		<designationCategory>Odyssey</designationCategory>
 		<uiOrder>2380</uiOrder>
 		<constructionSkillPrerequisite>6</constructionSkillPrerequisite>
@@ -106,7 +106,7 @@
 		<graphicData>
 			<texPath>Things/Building/MU_AdvancedUpgradesAssembler/MU_AdvancedUpgradesAssembler</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
-			<drawSize>(3,1.2)</drawSize>
+			<drawSize>(3,1)</drawSize>
 			<damageData>
 				<cornerTL>Damage/Corner</cornerTL>
 				<cornerTR>Damage/Corner</cornerTR>
@@ -208,7 +208,7 @@
 		<graphicData>
 			<texPath>Things/Building/MU_UpgradesFabricator/MU_UpgradesFabricator_Base</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
-			<drawSize>(1.5,1.5)</drawSize>
+			<drawSize>(1,1)</drawSize>
 			<damageData>
 				<cornerTL>Damage/Corner</cornerTL>
 				<cornerTR>Damage/Corner</cornerTR>
@@ -224,7 +224,7 @@
 		<thingCategories>
 			<li>BuildingsProduction</li>
 		</thingCategories>
-		<size>(2,1)</size>
+		<size>(1,1)</size>
 		<passability>PassThroughOnly</passability>
 		<pathCost>40</pathCost>
 		<fillPercent>0.3</fillPercent>
@@ -232,7 +232,7 @@
 		<surfaceType>Item</surfaceType>
 		<terrainAffordanceNeeded>Substructure</terrainAffordanceNeeded>
 		<hasInteractionCell>true</hasInteractionCell>
-		<interactionCellOffset>(1,0,-1)</interactionCellOffset>
+		<interactionCellOffset>(0,0,-1)</interactionCellOffset>
 		<designationCategory>Odyssey</designationCategory>
 		<uiOrder>2380</uiOrder>
 		<constructionSkillPrerequisite>8</constructionSkillPrerequisite>
@@ -274,7 +274,7 @@
 			<mechGestatorTopGraphic>
 				<texPath>Things/Building/MU_UpgradesFabricator/MU_UpgradesFabricator</texPath>
 				<graphicClass>Graphic_Multi</graphicClass>
-				<drawSize>(1.5,1.5)</drawSize>
+				<drawSize>(1,1)</drawSize>
 			</mechGestatorTopGraphic>
 			<gestatorFormingMote>
 				<north>EMGW_FabricatorGlow_North</north>

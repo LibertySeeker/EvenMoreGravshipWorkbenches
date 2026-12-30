@@ -1,42 +1,43 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 
-	<!-- Only loaded when Colony Manager Redux is active. Its code finds desks by thingClass and by the manager station comp, so both must stay. -->
-	<ThingDef ParentName="BenchBase" MayRequire="ilyvion.colonymanagerredux">
+	<!-- Only loaded when Colony Manager Redux and Vanilla Furniture Expanded (for the texture) are both active. Colony Manager Redux's code finds desks by thingClass and by the manager station comp, so both must stay. -->
+	<ThingDef ParentName="BenchBase" MayRequire="ilyvion.colonymanagerredux,VanillaExpanded.VFECore">
 		<defName>EMGW_CompactManagerDesk</defName>
 		<label>compact manager desk</label>
-		<description>A space-efficient, gravship-powered manager desk designed for use aboard gravships. Despite its smaller frame, it has the same computer and lets a manager work just as efficiently. It draws power directly from the grav engine.</description>
+		<description>A space-efficient, gravship-powered manager desk designed for use aboard gravships. Its old computer is slow to boot, but it lets a manager work just as efficiently as at a full-sized desk. It draws power directly from the grav engine.</description>
 		<thingClass>ColonyManagerRedux.Building_ManagerStation</thingClass>
 		<graphicData>
-			<texPath>Buildings/ManagerStation</texPath>
+			<texPath>NewThings/Joy/IndustrialComputer/IndustrialComputer</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<shaderType>CutoutComplex</shaderType>
-			<drawSize>(2.333,1)</drawSize>
+			<!-- The texture has a wide empty border: (2,2) makes the computer itself fill one tile. -->
+			<drawSize>(2,2)</drawSize>
+			<shadowData>
+				<volume>(0.7, 0.3, 0.7)</volume>
+			</shadowData>
 			<damageData>
-				<cornerTL>Damage/Corner</cornerTL>
-				<cornerTR>Damage/Corner</cornerTR>
-				<cornerBL>Damage/Corner</cornerBL>
-				<cornerBR>Damage/Corner</cornerBR>
+				<rect>(0.1,0.1,0.8,0.8)</rect>
 			</damageData>
 		</graphicData>
 		<altitudeLayer>Building</altitudeLayer>
-		<castEdgeShadows>true</castEdgeShadows>
-		<staticSunShadowHeight>0.20</staticSunShadowHeight>
+		<uiIconOffset>(0, 0.1)</uiIconOffset>
+		<uiIconScale>0.7</uiIconScale>
 		<constructEffect>ConstructMetal</constructEffect>
 		<minifiedDef>MinifiedThing</minifiedDef>
 		<thingCategories>
 			<li>BuildingsProduction</li>
 		</thingCategories>
 		<tickerType>Normal</tickerType>
-		<size>(2,1)</size>
+		<size>(1,1)</size>
+		<defaultPlacingRot>South</defaultPlacingRot>
 		<passability>PassThroughOnly</passability>
 		<pathCost>40</pathCost>
 		<fillPercent>0.3</fillPercent>
 		<canOverlapZones>false</canOverlapZones>
-		<surfaceType>Item</surfaceType>
 		<terrainAffordanceNeeded>Substructure</terrainAffordanceNeeded>
 		<hasInteractionCell>true</hasInteractionCell>
-		<interactionCellOffset>(1,0,-1)</interactionCellOffset>
+		<interactionCellOffset>(0,0,1)</interactionCellOffset>
 		<designationCategory>Odyssey</designationCategory>
 		<uiOrder>2380</uiOrder>
 		<constructionSkillPrerequisite>4</constructionSkillPrerequisite>

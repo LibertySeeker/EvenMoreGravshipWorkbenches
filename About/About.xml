@@ -3,7 +3,7 @@
 	<name>Even More Gravship Workbenches</name>
 	<author>tm4</author>
 	<packageId>tm4.EvenMoreGravshipWorkbenches</packageId>
-	<description>Adds compact gravship versions of the workbenches from Mechanoid Upgrades: the basic upgrades assembler, the advanced upgrades assembler and the upgrades fabricator.\n\nIf Colony Manager Redux is active, it also adds a compact manager desk.</description>
+	<description>Adds compact gravship versions of the workbenches from Mechanoid Upgrades: the basic upgrades assembler, the advanced upgrades assembler and the upgrades fabricator.\n\nIf Colony Manager Redux and Vanilla Furniture Expanded are both active, it also adds a compact manager desk.\n\nWith More Linkables, More Multi-Analyzers or Vanilla Furniture Expanded - Production, it adds wall-mounted versions of their cabinets, and compact versions of the kitchen sink cabinet, the techprint-analyzer and the advanced, shard and archo multi-analyzers.</description>
 	<supportedVersions>
 		<li>1.7</li>
 	</supportedVersions>
@@ -39,5 +39,10 @@
 		<li>vanillaexpanded.gravship</li>
 		<li>GoGaTio.MechanoidUpgrades</li>
 		<li>ilyvion.colonymanagerredux</li>
+		<li>VanillaExpanded.VFECore</li>
+		<li>4loris4.MoreLinkables</li>
+		<li>Happycam.MultiAnalyzers</li>
+		<li>VanillaExpanded.VFEProduction</li>
+		<li>Dubwise.DubsBadHygiene</li>
 	</loadAfter>
 </ModMetaData>
