@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<ThingDef ParentName="MU_UpgradesAssemblerMoteBase">
+		<defName>EMGW_BasicAssemblerGlow_North</defName>
+		<graphicData>
+			<texPath>Things/Mote/MU_BasicAssemblerGlow_north</texPath>
+			<drawSize>(2,1.333)</drawSize>
+		</graphicData>
+	</ThingDef>
+
+	<ThingDef ParentName="MU_UpgradesAssemblerMoteBase">
+		<defName>EMGW_BasicAssemblerGlow_East</defName>
+		<graphicData>
+			<texPath>Things/Mote/MU_BasicAssemblerGlow_east</texPath>
+			<drawSize>(1.333,2)</drawSize>
+		</graphicData>
+	</ThingDef>
+
+	<ThingDef ParentName="MU_UpgradesAssemblerMoteBase">
+		<defName>EMGW_BasicAssemblerGlow_South</defName>
+		<graphicData>
+			<texPath>Things/Mote/MU_BasicAssemblerGlow_south</texPath>
+			<drawSize>(2,1.333)</drawSize>
+		</graphicData>
+	</ThingDef>
+
+	<ThingDef ParentName="MU_UpgradesAssemblerMoteBase">
+		<defName>EMGW_BasicAssemblerGlow_West</defName>
+		<graphicData>
+			<texPath>Things/Mote/MU_BasicAssemblerGlow_west</texPath>
+			<drawSize>(1.333,2)</drawSize>
+		</graphicData>
+	</ThingDef>
+
+	<ThingDef ParentName="MU_UpgradesAssemblerMoteBase">
+		<defName>EMGW_AdvancedAssemblerGlow_North</defName>
+		<graphicData>
+			<texPath>Things/Mote/MU_AdvancedAssemblerGlow_north</texPath>
+			<drawSize>(3,1.2)</drawSize>
+		</graphicData>
+	</ThingDef>
+
+	<ThingDef ParentName="MU_UpgradesAssemblerMoteBase">
+		<defName>EMGW_AdvancedAssemblerGlow_East</defName>
+		<graphicData>
+			<texPath>Things/Mote/MU_AdvancedAssemblerGlow_east</texPath>
+			<drawSize>(1.2,3)</drawSize>
+		</graphicData>
+	</ThingDef>
+
+	<ThingDef ParentName="MU_UpgradesAssemblerMoteBase">
+		<defName>EMGW_AdvancedAssemblerGlow_South</defName>
+		<graphicData>
+			<texPath>Things/Mote/MU_AdvancedAssemblerGlow_south</texPath>
+			<drawSize>(3,1.2)</drawSize>
+		</graphicData>
+	</ThingDef>
+
+	<ThingDef ParentName="MU_UpgradesAssemblerMoteBase">
+		<defName>EMGW_AdvancedAssemblerGlow_West</defName>
+		<graphicData>
+			<texPath>Things/Mote/MU_AdvancedAssemblerGlow_west</texPath>
+			<drawSize>(1.2,3)</drawSize>
+		</graphicData>
+	</ThingDef>
+
+	<ThingDef ParentName="MU_UpgradesAssemblerMoteBase">
+		<defName>EMGW_FabricatorGlow_North</defName>
+		<graphicData>
+			<texPath>Things/Mote/MU_UpgradesFabricatorGlow_north</texPath>
+			<drawSize>(1.5,1.5)</drawSize>
+		</graphicData>
+	</ThingDef>
+
+	<ThingDef ParentName="MU_UpgradesAssemblerMoteBase">
+		<defName>EMGW_FabricatorGlow_East</defName>
+		<graphicData>
+			<texPath>Things/Mote/MU_UpgradesFabricatorGlow_east</texPath>
+			<drawSize>(1.5,1.5)</drawSize>
+		</graphicData>
+	</ThingDef>
+
+	<ThingDef ParentName="MU_UpgradesAssemblerMoteBase">
+		<defName>EMGW_FabricatorGlow_South</defName>
+		<graphicData>
+			<texPath>Things/Mote/MU_UpgradesFabricatorGlow_north</texPath>
+			<drawSize>(1.5,1.5)</drawSize>
+		</graphicData>
+	</ThingDef>
+
+</Defs>

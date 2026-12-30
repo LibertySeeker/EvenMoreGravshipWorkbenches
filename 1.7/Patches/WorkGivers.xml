@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>/Defs/WorkGiverDef[defName="MU_DoBillsUpgradeCrafter"]/fixedBillGiverDefs</xpath>
+		<value>
+			<li>EMGW_CompactBasicUpgradesAssembler</li>
+			<li>EMGW_CompactAdvancedUpgradesAssembler</li>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>/Defs/WorkGiverDef[defName="MU_DoBillsUpgradeFabricator"]/fixedBillGiverDefs</xpath>
+		<value>
+			<li>EMGW_CompactUpgradesFabricator</li>
+		</value>
+	</Operation>
+
+</Patch>

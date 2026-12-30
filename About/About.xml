@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+	<name>Even More Gravship Workbenches</name>
+	<author>tm4</author>
+	<packageId>tm4.EvenMoreGravshipWorkbenches</packageId>
+	<description>Adds compact gravship versions of the workbenches from Mechanoid Upgrades: the basic upgrades assembler, the advanced upgrades assembler and the upgrades fabricator.</description>
+	<supportedVersions>
+		<li>1.7</li>
+	</supportedVersions>
+	<modDependencies>
+		<li>
+			<packageId>Ludeon.RimWorld.Biotech</packageId>
+			<displayName>Biotech</displayName>
+		</li>
+		<li>
+			<packageId>Ludeon.RimWorld.Odyssey</packageId>
+			<displayName>Odyssey</displayName>
+		</li>
+		<li>
+			<packageId>OskarPotocki.VanillaFactionsExpanded.Core</packageId>
+			<displayName>Vanilla Expanded Framework</displayName>
+			<steamWorkshopUrl>steam://url/CommunityFilePage/2023507013</steamWorkshopUrl>
+		</li>
+		<li>
+			<packageId>vanillaexpanded.gravship</packageId>
+			<displayName>Vanilla Gravship Expanded - Chapter 1</displayName>
+			<steamWorkshopUrl>steam://url/CommunityFilePage/3609835606</steamWorkshopUrl>
+		</li>
+		<li>
+			<packageId>GoGaTio.MechanoidUpgrades</packageId>
+			<displayName>Mechanoid Upgrades</displayName>
+			<steamWorkshopUrl>steam://url/CommunityFilePage/3365118555</steamWorkshopUrl>
+		</li>
+	</modDependencies>
+	<loadAfter>
+		<li>Ludeon.RimWorld.Biotech</li>
+		<li>Ludeon.RimWorld.Odyssey</li>
+		<li>OskarPotocki.VanillaFactionsExpanded.Core</li>
+		<li>vanillaexpanded.gravship</li>
+		<li>GoGaTio.MechanoidUpgrades</li>
+	</loadAfter>
+</ModMetaData>

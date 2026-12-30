@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<ThingDef ParentName="BenchBase">
+		<defName>EMGW_CompactBasicUpgradesAssembler</defName>
+		<label>compact basic upgrades assembler</label>
+		<description>A space-efficient, gravship-powered work station for producing low-tier mechanoid upgrades. It draws power directly from the grav engine.</description>
+		<thingClass>Building_WorkTable</thingClass>
+		<graphicData>
+			<texPath>Things/Building/MU_BasicUpgradesAssembler/MU_BasicUpgradesAssembler</texPath>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<drawSize>(2,1.333)</drawSize>
+			<damageData>
+				<cornerTL>Damage/Corner</cornerTL>
+				<cornerTR>Damage/Corner</cornerTR>
+				<cornerBL>Damage/Corner</cornerBL>
+				<cornerBR>Damage/Corner</cornerBR>
+			</damageData>
+		</graphicData>
+		<altitudeLayer>Building</altitudeLayer>
+		<castEdgeShadows>true</castEdgeShadows>
+		<staticSunShadowHeight>0.20</staticSunShadowHeight>
+		<constructEffect>ConstructMetal</constructEffect>
+		<minifiedDef>MinifiedThing</minifiedDef>
+		<thingCategories>
+			<li>BuildingsProduction</li>
+		</thingCategories>
+		<size>(2,1)</size>
+		<passability>PassThroughOnly</passability>
+		<pathCost>40</pathCost>
+		<fillPercent>0.3</fillPercent>
+		<canOverlapZones>false</canOverlapZones>
+		<surfaceType>Item</surfaceType>
+		<terrainAffordanceNeeded>Substructure</terrainAffordanceNeeded>
+		<hasInteractionCell>true</hasInteractionCell>
+		<interactionCellOffset>(1,0,-1)</interactionCellOffset>
+		<designationCategory>Odyssey</designationCategory>
+		<uiOrder>2380</uiOrder>
+		<constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+		<statBases>
+			<WorkToBuild>7000</WorkToBuild>
+			<MaxHitPoints>180</MaxHitPoints>
+			<Mass>20</Mass>
+			<Flammability>0.5</Flammability>
+		</statBases>
+		<costList>
+			<Steel>70</Steel>
+			<Plasteel>20</Plasteel>
+			<ComponentIndustrial>4</ComponentIndustrial>
+			<GravlitePanel>6</GravlitePanel>
+		</costList>
+		<researchPrerequisites>
+			<li>VGE_CompactWorkspaces</li>
+			<li>MU_BasicUpgrades</li>
+		</researchPrerequisites>
+		<inspectorTabs>
+			<li>ITab_Bills</li>
+		</inspectorTabs>
+		<comps>
+			<li Class="CompProperties_Breakdownable"/>
+			<li Class="CompProperties_MoteEmitter">
+				<perRotationMotes>
+					<li>EMGW_BasicAssemblerGlow_North</li>
+					<li>EMGW_BasicAssemblerGlow_East</li>
+					<li>EMGW_BasicAssemblerGlow_South</li>
+					<li>EMGW_BasicAssemblerGlow_West</li>
+				</perRotationMotes>
+				<useParentRotation>false</useParentRotation>
+			</li>
+			<li Class="CompProperties_AffectedByFacilities">
+				<linkableFacilities>
+					<li>MU_AssemblyCentrifuge</li>
+				</linkableFacilities>
+			</li>
+		</comps>
+		<building>
+			<ai_chillDestination>false</ai_chillDestination>
+			<spawnedConceptLearnOpportunity>BillsTab</spawnedConceptLearnOpportunity>
+			<workTableRoomRole IsNull="True"/>
+			<relatedTerrain>
+				<li>Substructure</li>
+			</relatedTerrain>
+		</building>
+		<placeWorkers>
+			<li>PlaceWorker_ShowFacilitiesConnections</li>
+			<li>PlaceWorker_PreventInteractionSpotOverlap</li>
+		</placeWorkers>
+		<descriptionHyperlinks>
+			<ThingDef>MU_MechUpgrader</ThingDef>
+			<ThingDef>MU_AssemblyCentrifuge</ThingDef>
+		</descriptionHyperlinks>
+		<modExtensions>
+			<li Class="VEF.Buildings.RecipeInheritanceExtension">
+				<inheritRecipesFrom>
+					<li>MU_BasicUpgradesAssembler</li>
+				</inheritRecipesFrom>
+			</li>
+		</modExtensions>
+	</ThingDef>
+
+	<ThingDef ParentName="BenchBase">
+		<defName>EMGW_CompactAdvancedUpgradesAssembler</defName>
+		<label>compact advanced upgrades assembler</label>
+		<description>A space-efficient, gravship-powered work station for producing high-tier mechanoid upgrades. It draws power directly from the grav engine.</description>
+		<thingClass>Building_WorkTable</thingClass>
+		<graphicData>
+			<texPath>Things/Building/MU_AdvancedUpgradesAssembler/MU_AdvancedUpgradesAssembler</texPath>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<drawSize>(3,1.2)</drawSize>
+			<damageData>
+				<cornerTL>Damage/Corner</cornerTL>
+				<cornerTR>Damage/Corner</cornerTR>
+				<cornerBL>Damage/Corner</cornerBL>
+				<cornerBR>Damage/Corner</cornerBR>
+			</damageData>
+		</graphicData>
+		<altitudeLayer>Building</altitudeLayer>
+		<castEdgeShadows>true</castEdgeShadows>
+		<staticSunShadowHeight>0.20</staticSunShadowHeight>
+		<constructEffect>ConstructMetal</constructEffect>
+		<minifiedDef>MinifiedThing</minifiedDef>
+		<thingCategories>
+			<li>BuildingsProduction</li>
+		</thingCategories>
+		<size>(3,1)</size>
+		<passability>PassThroughOnly</passability>
+		<pathCost>40</pathCost>
+		<fillPercent>0.3</fillPercent>
+		<canOverlapZones>false</canOverlapZones>
+		<surfaceType>Item</surfaceType>
+		<terrainAffordanceNeeded>Substructure</terrainAffordanceNeeded>
+		<hasInteractionCell>true</hasInteractionCell>
+		<interactionCellOffset>(0,0,-1)</interactionCellOffset>
+		<designationCategory>Odyssey</designationCategory>
+		<uiOrder>2380</uiOrder>
+		<constructionSkillPrerequisite>8</constructionSkillPrerequisite>
+		<statBases>
+			<WorkToBuild>10000</WorkToBuild>
+			<MaxHitPoints>220</MaxHitPoints>
+			<Mass>25</Mass>
+			<Flammability>0.5</Flammability>
+		</statBases>
+		<costList>
+			<Steel>90</Steel>
+			<Plasteel>40</Plasteel>
+			<ComponentIndustrial>2</ComponentIndustrial>
+			<ComponentSpacer>1</ComponentSpacer>
+			<GravlitePanel>6</GravlitePanel>
+		</costList>
+		<researchPrerequisites>
+			<li>VGE_CompactWorkspaces</li>
+			<li>MU_StandardUpgrades</li>
+		</researchPrerequisites>
+		<inspectorTabs>
+			<li>ITab_Bills</li>
+		</inspectorTabs>
+		<comps>
+			<li Class="CompProperties_Breakdownable"/>
+			<li Class="CompProperties_MoteEmitter">
+				<perRotationMotes>
+					<li>EMGW_AdvancedAssemblerGlow_North</li>
+					<li>EMGW_AdvancedAssemblerGlow_East</li>
+					<li>EMGW_AdvancedAssemblerGlow_South</li>
+					<li>EMGW_AdvancedAssemblerGlow_West</li>
+				</perRotationMotes>
+				<useParentRotation>false</useParentRotation>
+			</li>
+			<li Class="CompProperties_AffectedByFacilities">
+				<linkableFacilities>
+					<li>MU_AssemblyCentrifuge</li>
+				</linkableFacilities>
+			</li>
+		</comps>
+		<building>
+			<ai_chillDestination>false</ai_chillDestination>
+			<spawnedConceptLearnOpportunity>BillsTab</spawnedConceptLearnOpportunity>
+			<workTableRoomRole IsNull="True"/>
+			<relatedTerrain>
+				<li>Substructure</li>
+			</relatedTerrain>
+		</building>
+		<placeWorkers>
+			<li>PlaceWorker_ShowFacilitiesConnections</li>
+			<li>PlaceWorker_PreventInteractionSpotOverlap</li>
+		</placeWorkers>
+		<descriptionHyperlinks>
+			<ThingDef>MU_MechUpgrader</ThingDef>
+			<ThingDef>MU_AssemblyCentrifuge</ThingDef>
+		</descriptionHyperlinks>
+		<modExtensions>
+			<li Class="VEF.Buildings.RecipeInheritanceExtension">
+				<inheritRecipesFrom>
+					<li>MU_AdvancedUpgradesAssembler</li>
+				</inheritRecipesFrom>
+			</li>
+		</modExtensions>
+	</ThingDef>
+
+	<ThingDef ParentName="BenchBase">
+		<defName>EMGW_CompactUpgradesFabricator</defName>
+		<label>compact upgrades fabricator</label>
+		<description>A space-efficient version of the upgrades fabricator, designed for use aboard gravships. It still needs a power connection.</description>
+		<thingClass>MU.Building_UpgradesImprover</thingClass>
+		<drawerType>MapMeshAndRealTime</drawerType>
+		<tickerType>Normal</tickerType>
+		<noRightClickDraftAttack>true</noRightClickDraftAttack>
+		<uiIconPath>Things/Building/MU_UpgradesFabricator/MU_UpgradesFabricator_Icon</uiIconPath>
+		<graphicData>
+			<texPath>Things/Building/MU_UpgradesFabricator/MU_UpgradesFabricator_Base</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>(1.5,1.5)</drawSize>
+			<damageData>
+				<cornerTL>Damage/Corner</cornerTL>
+				<cornerTR>Damage/Corner</cornerTR>
+				<cornerBL>Damage/Corner</cornerBL>
+				<cornerBR>Damage/Corner</cornerBR>
+			</damageData>
+		</graphicData>
+		<altitudeLayer>Building</altitudeLayer>
+		<castEdgeShadows>true</castEdgeShadows>
+		<staticSunShadowHeight>0.20</staticSunShadowHeight>
+		<constructEffect>ConstructMetal</constructEffect>
+		<minifiedDef>MinifiedThing</minifiedDef>
+		<thingCategories>
+			<li>BuildingsProduction</li>
+		</thingCategories>
+		<size>(2,1)</size>
+		<passability>PassThroughOnly</passability>
+		<pathCost>40</pathCost>
+		<fillPercent>0.3</fillPercent>
+		<canOverlapZones>false</canOverlapZones>
+		<surfaceType>Item</surfaceType>
+		<terrainAffordanceNeeded>Substructure</terrainAffordanceNeeded>
+		<hasInteractionCell>true</hasInteractionCell>
+		<interactionCellOffset>(1,0,-1)</interactionCellOffset>
+		<designationCategory>Odyssey</designationCategory>
+		<uiOrder>2380</uiOrder>
+		<constructionSkillPrerequisite>8</constructionSkillPrerequisite>
+		<statBases>
+			<WorkToBuild>7000</WorkToBuild>
+			<MaxHitPoints>180</MaxHitPoints>
+			<Mass>12</Mass>
+			<Flammability>0.5</Flammability>
+		</statBases>
+		<costList>
+			<Steel>30</Steel>
+			<Plasteel>30</Plasteel>
+			<ComponentIndustrial>4</ComponentIndustrial>
+			<Gold>1</Gold>
+			<GravlitePanel>6</GravlitePanel>
+		</costList>
+		<researchPrerequisites>
+			<li>VGE_CompactWorkspaces</li>
+			<li>MU_UpgradeFabricator</li>
+		</researchPrerequisites>
+		<inspectorTabs>
+			<li>ITab_Bills</li>
+		</inspectorTabs>
+		<comps>
+			<li Class="CompProperties_Breakdownable"/>
+			<li Class="CompProperties_Power">
+				<compClass>CompPowerTrader</compClass>
+				<basePowerConsumption>50</basePowerConsumption>
+			</li>
+			<li Class="CompProperties_Flickable"/>
+		</comps>
+		<building>
+			<ai_chillDestination>false</ai_chillDestination>
+			<spawnedConceptLearnOpportunity>BillsTab</spawnedConceptLearnOpportunity>
+			<workTableRoomRole IsNull="True"/>
+			<relatedTerrain>
+				<li>Substructure</li>
+			</relatedTerrain>
+			<mechGestatorTopGraphic>
+				<texPath>Things/Building/MU_UpgradesFabricator/MU_UpgradesFabricator</texPath>
+				<graphicClass>Graphic_Multi</graphicClass>
+				<drawSize>(1.5,1.5)</drawSize>
+			</mechGestatorTopGraphic>
+			<gestatorFormingMote>
+				<north>EMGW_FabricatorGlow_North</north>
+				<east>EMGW_FabricatorGlow_East</east>
+				<south>EMGW_FabricatorGlow_South</south>
+				<west>EMGW_FabricatorGlow_East</west>
+			</gestatorFormingMote>
+		</building>
+		<placeWorkers>
+			<li>PlaceWorker_PreventInteractionSpotOverlap</li>
+			<li>MU.PlaceWorker_UpgradeImproverTop</li>
+		</placeWorkers>
+		<descriptionHyperlinks>
+			<ThingDef>MU_MechUpgrader</ThingDef>
+			<ThingDef>MU_AssemblyCentrifuge</ThingDef>
+		</descriptionHyperlinks>
+		<modExtensions>
+			<li Class="VEF.Buildings.RecipeInheritanceExtension">
+				<inheritRecipesFrom>
+					<li>MU_UpgradesFabricator</li>
+				</inheritRecipesFrom>
+			</li>
+		</modExtensions>
+	</ThingDef>
+
+</Defs>
