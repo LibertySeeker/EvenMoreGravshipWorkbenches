@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<!-- Only loaded when Colony Manager Redux is active. Its code finds desks by thingClass and by the manager station comp, so both must stay. -->
+	<ThingDef ParentName="BenchBase" MayRequire="ilyvion.colonymanagerredux">
+		<defName>EMGW_CompactManagerDesk</defName>
+		<label>compact manager desk</label>
+		<description>A space-efficient, gravship-powered manager desk designed for use aboard gravships. Despite its smaller frame, it has the same computer and lets a manager work just as efficiently. It draws power directly from the grav engine.</description>
+		<thingClass>ColonyManagerRedux.Building_ManagerStation</thingClass>
+		<graphicData>
+			<texPath>Buildings/ManagerStation</texPath>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<shaderType>CutoutComplex</shaderType>
+			<drawSize>(2.333,1)</drawSize>
+			<damageData>
+				<cornerTL>Damage/Corner</cornerTL>
+				<cornerTR>Damage/Corner</cornerTR>
+				<cornerBL>Damage/Corner</cornerBL>
+				<cornerBR>Damage/Corner</cornerBR>
+			</damageData>
+		</graphicData>
+		<altitudeLayer>Building</altitudeLayer>
+		<castEdgeShadows>true</castEdgeShadows>
+		<staticSunShadowHeight>0.20</staticSunShadowHeight>
+		<constructEffect>ConstructMetal</constructEffect>
+		<minifiedDef>MinifiedThing</minifiedDef>
+		<thingCategories>
+			<li>BuildingsProduction</li>
+		</thingCategories>
+		<tickerType>Normal</tickerType>
+		<size>(2,1)</size>
+		<passability>PassThroughOnly</passability>
+		<pathCost>40</pathCost>
+		<fillPercent>0.3</fillPercent>
+		<canOverlapZones>false</canOverlapZones>
+		<surfaceType>Item</surfaceType>
+		<terrainAffordanceNeeded>Substructure</terrainAffordanceNeeded>
+		<hasInteractionCell>true</hasInteractionCell>
+		<interactionCellOffset>(1,0,-1)</interactionCellOffset>
+		<designationCategory>Odyssey</designationCategory>
+		<uiOrder>2380</uiOrder>
+		<constructionSkillPrerequisite>4</constructionSkillPrerequisite>
+		<statBases>
+			<WorkToBuild>3000</WorkToBuild>
+			<MaxHitPoints>180</MaxHitPoints>
+			<Mass>15</Mass>
+			<Flammability>1.0</Flammability>
+		</statBases>
+		<stuffCategories>
+			<li>Metallic</li>
+			<li>Woody</li>
+			<li>Stony</li>
+		</stuffCategories>
+		<costStuffCount>75</costStuffCount>
+		<costList>
+			<Steel>50</Steel>
+			<ComponentIndustrial>2</ComponentIndustrial>
+			<GravlitePanel>6</GravlitePanel>
+		</costList>
+		<researchPrerequisites>
+			<li>VGE_CompactWorkspaces</li>
+			<li>ManagingSoftware</li>
+		</researchPrerequisites>
+		<comps>
+			<li Class="ColonyManagerRedux.CompProperties_ManagerStation">
+				<speed>500</speed>
+			</li>
+			<li Class="CompProperties_Forbiddable"/>
+			<li Class="CompProperties_Breakdownable"/>
+			<li Class="CompProperties_AffectedByFacilities">
+				<linkableFacilities>
+					<li>ToolCabinet</li>
+				</linkableFacilities>
+			</li>
+		</comps>
+		<building>
+			<paintable>true</paintable>
+			<ai_chillDestination>false</ai_chillDestination>
+			<relatedTerrain>
+				<li>Substructure</li>
+			</relatedTerrain>
+		</building>
+		<placeWorkers>
+			<li>PlaceWorker_ShowFacilitiesConnections</li>
+			<li>PlaceWorker_PreventInteractionSpotOverlap</li>
+		</placeWorkers>
+	</ThingDef>
+
+</Defs>

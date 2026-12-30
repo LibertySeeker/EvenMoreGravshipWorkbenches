@@ -3,7 +3,7 @@
 	<name>Even More Gravship Workbenches</name>
 	<author>tm4</author>
 	<packageId>tm4.EvenMoreGravshipWorkbenches</packageId>
-	<description>Adds compact gravship versions of the workbenches from Mechanoid Upgrades: the basic upgrades assembler, the advanced upgrades assembler and the upgrades fabricator.</description>
+	<description>Adds compact gravship versions of the workbenches from Mechanoid Upgrades: the basic upgrades assembler, the advanced upgrades assembler and the upgrades fabricator.\n\nIf Colony Manager Redux is active, it also adds a compact manager desk.</description>
 	<supportedVersions>
 		<li>1.7</li>
 	</supportedVersions>
@@ -38,5 +38,6 @@
 		<li>OskarPotocki.VanillaFactionsExpanded.Core</li>
 		<li>vanillaexpanded.gravship</li>
 		<li>GoGaTio.MechanoidUpgrades</li>
+		<li>ilyvion.colonymanagerredux</li>
 	</loadAfter>
 </ModMetaData>
