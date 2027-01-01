@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<XmlExtensions.SettingsMenuDef>
+		<defName>tm4_EvenMoreGravshipWorkbenches</defName>
+		<label>Even More Gravship Workbenches</label>
+		<modId>tm4.EvenMoreGravshipWorkbenches</modId>
+		<defaultSpacing>6</defaultSpacing>
+		<settings>
+			<li Class="XmlExtensions.Setting.Text">
+				<text>How many genepacks each gene bank can hold. Changes apply when you close this window, including to gene banks that are already built. If you lower a capacity, genepacks already stored stay inside.</text>
+			</li>
+			<li Class="XmlExtensions.Setting.GapLine"/>
+			<!-- The minimum stays at 1: a higher one makes the number fields jump while you type. -->
+			<li Class="XmlExtensions.Setting.Text">
+				<text>Gravship gene banks</text>
+				<font>Medium</font>
+			</li>
+			<li Class="XmlExtensions.Setting.Slider">
+				<key>geneArchiveCapacity</key>
+				<label>Compact gene archive: {geneArchiveCapacity} genepacks (default {defaultValue})</label>
+				<defaultValue>48</defaultValue>
+				<min>1</min>
+				<max>480</max>
+				<decimals>0</decimals>
+			</li>
+			<li Class="XmlExtensions.Setting.Numeric">
+				<key>geneArchiveCapacity</key>
+				<label>Exact number (1 to 480)</label>
+				<defaultValue>48</defaultValue>
+				<min>1</min>
+				<max>480</max>
+				<decimals>0</decimals>
+			</li>
+			<li Class="XmlExtensions.Setting.Gap"/>
+			<li Class="XmlExtensions.Setting.Slider">
+				<key>geneRegisterCapacity</key>
+				<label>Compact gene register: {geneRegisterCapacity} genepacks (default {defaultValue})</label>
+				<defaultValue>160</defaultValue>
+				<min>1</min>
+				<max>1600</max>
+				<decimals>0</decimals>
+			</li>
+			<li Class="XmlExtensions.Setting.Numeric">
+				<key>geneRegisterCapacity</key>
+				<label>Exact number (1 to 1600)</label>
+				<defaultValue>160</defaultValue>
+				<min>1</min>
+				<max>1600</max>
+				<decimals>0</decimals>
+			</li>
+			<li Class="XmlExtensions.Setting.Gap"/>
+			<li Class="XmlExtensions.Setting.Text">
+				<text>Original gene banks (Oops All Gene Banks)</text>
+				<font>Medium</font>
+			</li>
+			<li Class="XmlExtensions.Setting.Slider">
+				<key>originalGeneArchiveCapacity</key>
+				<label>Gene archive: {originalGeneArchiveCapacity} genepacks (default {defaultValue})</label>
+				<defaultValue>24</defaultValue>
+				<min>1</min>
+				<max>480</max>
+				<decimals>0</decimals>
+			</li>
+			<li Class="XmlExtensions.Setting.Numeric">
+				<key>originalGeneArchiveCapacity</key>
+				<label>Exact number (1 to 480)</label>
+				<defaultValue>24</defaultValue>
+				<min>1</min>
+				<max>480</max>
+				<decimals>0</decimals>
+			</li>
+			<li Class="XmlExtensions.Setting.Gap"/>
+			<li Class="XmlExtensions.Setting.Slider">
+				<key>originalGeneRegisterCapacity</key>
+				<label>Gene register: {originalGeneRegisterCapacity} genepacks (default {defaultValue})</label>
+				<defaultValue>80</defaultValue>
+				<min>1</min>
+				<max>1600</max>
+				<decimals>0</decimals>
+			</li>
+			<li Class="XmlExtensions.Setting.Numeric">
+				<key>originalGeneRegisterCapacity</key>
+				<label>Exact number (1 to 1600)</label>
+				<defaultValue>80</defaultValue>
+				<min>1</min>
+				<max>1600</max>
+				<decimals>0</decimals>
+			</li>
+			<li Class="XmlExtensions.Setting.Gap"/>
+			<li Class="XmlExtensions.Setting.ResetSettings"/>
+		</settings>
+		<!-- Updates the loaded buildings, so no restart is needed. -->
+		<postCloseActions>
+			<li Class="XmlExtensions.Action.ApplyOperations">
+				<apply>
+					<Operation Class="XmlExtensions.UseSetting">
+						<modId>tm4.EvenMoreGravshipWorkbenches</modId>
+						<key>geneArchiveCapacity</key>
+						<defaultValue>48</defaultValue>
+						<apply>
+							<Operation Class="XmlExtensions.DefDatabaseOperationReplace">
+								<objPath>ThingDef/[defName="EMGW_CompactGeneArchive"]/comps/[@Class="CompProperties_GenepackContainer"]/maxCapacity</objPath>
+								<value>
+									<maxCapacity>{geneArchiveCapacity}</maxCapacity>
+								</value>
+							</Operation>
+						</apply>
+					</Operation>
+					<Operation Class="XmlExtensions.UseSetting">
+						<modId>tm4.EvenMoreGravshipWorkbenches</modId>
+						<key>geneRegisterCapacity</key>
+						<defaultValue>160</defaultValue>
+						<apply>
+							<Operation Class="XmlExtensions.DefDatabaseOperationReplace">
+								<objPath>ThingDef/[defName="EMGW_CompactGeneRegister"]/comps/[@Class="CompProperties_GenepackContainer"]/maxCapacity</objPath>
+								<value>
+									<maxCapacity>{geneRegisterCapacity}</maxCapacity>
+								</value>
+							</Operation>
+						</apply>
+					</Operation>
+					<Operation Class="XmlExtensions.UseSetting">
+						<modId>tm4.EvenMoreGravshipWorkbenches</modId>
+						<key>originalGeneArchiveCapacity</key>
+						<defaultValue>24</defaultValue>
+						<apply>
+							<Operation Class="XmlExtensions.DefDatabaseOperationReplace">
+								<objPath>ThingDef/[defName="ThingGeneArchive"]/comps/[@Class="CompProperties_GenepackContainer"]/maxCapacity</objPath>
+								<value>
+									<maxCapacity>{originalGeneArchiveCapacity}</maxCapacity>
+								</value>
+							</Operation>
+						</apply>
+					</Operation>
+					<Operation Class="XmlExtensions.UseSetting">
+						<modId>tm4.EvenMoreGravshipWorkbenches</modId>
+						<key>originalGeneRegisterCapacity</key>
+						<defaultValue>80</defaultValue>
+						<apply>
+							<Operation Class="XmlExtensions.DefDatabaseOperationReplace">
+								<objPath>ThingDef/[defName="ThingGeneRegister"]/comps/[@Class="CompProperties_GenepackContainer"]/maxCapacity</objPath>
+								<value>
+									<maxCapacity>{originalGeneRegisterCapacity}</maxCapacity>
+								</value>
+							</Operation>
+						</apply>
+					</Operation>
+				</apply>
+			</li>
+		</postCloseActions>
+	</XmlExtensions.SettingsMenuDef>
+
+</Defs>

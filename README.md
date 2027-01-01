@@ -31,7 +31,17 @@ With Dubs Bad Hygiene, the compact sink is a working basin.
 
 The textures in `Textures/` are edited from Vanilla Gravship Expanded, Vanilla Furniture Expanded - Production and More Linkables. The rest are loaded from the original mods.
 
+## Optional gene banks
+With Oops All Gene Banks, two gravship gene banks that keep the original size but hold twice as many genepacks. They cost more than the originals plus gravlite panels, and need gravship substructure but no power connection.
+
+| Building | Size | Capacity (original) |
+|---|---|---|
+| Compact gene archive | 2x2 | 48 (24) |
+| Compact gene register | 3x2 | 160 (80) |
+
+With XML Extensions, these capacities and those of the original gene archive and gene register can be changed in the mod settings, without a restart.
+
 ## Requirements
 Biotech, Odyssey, Vanilla Expanded Framework, Vanilla Gravship Expanded - Chapter 1, Mechanoid Upgrades
 
-Optional: Colony Manager Redux and Vanilla Furniture Expanded, both needed for the compact manager desk; More Linkables, More Multi-Analyzers and Vanilla Furniture Expanded - Production, for the cabinets and analyzers.
+Optional: Colony Manager Redux and Vanilla Furniture Expanded, both needed for the compact manager desk; More Linkables, More Multi-Analyzers and Vanilla Furniture Expanded - Production, for the cabinets and analyzers; Oops All Gene Banks, for the gene banks; XML Extensions, to change their capacity.

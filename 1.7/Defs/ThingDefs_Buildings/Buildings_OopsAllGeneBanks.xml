@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<!-- Only loaded when Oops All Gene Banks is active. Same size as the originals, double the capacity.
+	With XML Extensions, the capacities can be changed in game: see 1.7/Mods/XmlExtensions. -->
+
+	<ThingDef ParentName="GeneBuildingBase" MayRequire="redundant.oopsallgenepacks">
+		<defName>EMGW_CompactGeneArchive</defName>
+		<label>compact gene archive</label>
+		<description>A denser version of the gene archive, built into a gravship's substructure. It fits in the same space but stores far more genepacks, and makes them usable to create new xenogerms when placed near a gene assembler. It draws power directly from the grav engine, prevents genepacks from deteriorating and slowly repairs deterioration.</description>
+		<graphicData>
+			<texPath>Things/TextureGeneArchive</texPath>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<drawSize>(2,2)</drawSize>
+			<shadowData>
+				<volume>(1.7,0.3,0.85)</volume>
+			</shadowData>
+		</graphicData>
+		<castEdgeShadows>true</castEdgeShadows>
+		<minifiedDef>MinifiedThing</minifiedDef>
+		<tickerType>Rare</tickerType>
+		<passability>PassThroughOnly</passability>
+		<rotatable>false</rotatable>
+		<defaultPlacingRot>North</defaultPlacingRot>
+		<terrainAffordanceNeeded>Substructure</terrainAffordanceNeeded>
+		<size>(2,2)</size>
+		<statBases>
+			<MaxHitPoints>800</MaxHitPoints>
+			<WorkToBuild>10000</WorkToBuild>
+			<Mass>20</Mass>
+			<Flammability>0</Flammability>
+		</statBases>
+		<thingCategories>
+			<li>BuildingsProduction</li>
+		</thingCategories>
+		<inspectorTabs>
+			<li>ITab_ContentsGenepackHolder</li>
+		</inspectorTabs>
+		<costList>
+			<Steel>300</Steel>
+			<ComponentIndustrial>8</ComponentIndustrial>
+			<GravlitePanel>10</GravlitePanel>
+		</costList>
+		<constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+		<researchPrerequisites>
+			<li>VGE_CompactWorkspaces</li>
+			<li>ResearchGeneArchive</li>
+		</researchPrerequisites>
+		<designationCategory>Odyssey</designationCategory>
+		<uiOrder>2383</uiOrder>
+		<descriptionHyperlinks>
+			<ThingDef>Genepack</ThingDef>
+			<ThingDef>GeneAssembler</ThingDef>
+		</descriptionHyperlinks>
+		<comps>
+			<li Class="CompProperties_GenepackContainer">
+				<maxCapacity>48</maxCapacity>
+			</li>
+			<li Class="CompProperties_Facility">
+				<maxSimultaneous>100</maxSimultaneous>
+				<maxDistance>12.9</maxDistance>
+			</li>
+		</comps>
+		<modExtensions>
+			<li Class="VEF.Buildings.FacilityExtension">
+				<copyLinksFrom>
+					<li>ThingGeneArchive</li>
+				</copyLinksFrom>
+			</li>
+			<!-- Lets traders see the genepacks stored inside. -->
+			<li Class="VEF.Genes.GeneBankExtension"/>
+		</modExtensions>
+	</ThingDef>
+
+	<ThingDef ParentName="GeneBuildingBase" MayRequire="redundant.oopsallgenepacks">
+		<defName>EMGW_CompactGeneRegister</defName>
+		<label>compact gene register</label>
+		<description>A denser version of the gene register, built into a gravship's substructure. It fits in the same space but stores far more genepacks, and makes them usable to create new xenogerms when placed near a gene assembler. It draws power directly from the grav engine, prevents genepacks from deteriorating and slowly repairs deterioration.</description>
+		<graphicData>
+			<texPath>Things/TextureGeneRegister/TextureGeneRegister</texPath>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<drawSize>(3,2)</drawSize>
+			<shadowData>
+				<volume>(1.7,0.3,0.85)</volume>
+			</shadowData>
+		</graphicData>
+		<castEdgeShadows>true</castEdgeShadows>
+		<minifiedDef>MinifiedThing</minifiedDef>
+		<tickerType>Rare</tickerType>
+		<passability>PassThroughOnly</passability>
+		<rotatable>true</rotatable>
+		<defaultPlacingRot>North</defaultPlacingRot>
+		<terrainAffordanceNeeded>Substructure</terrainAffordanceNeeded>
+		<size>(3,2)</size>
+		<statBases>
+			<MaxHitPoints>1500</MaxHitPoints>
+			<WorkToBuild>15000</WorkToBuild>
+			<Mass>20</Mass>
+			<Flammability>0</Flammability>
+		</statBases>
+		<thingCategories>
+			<li>BuildingsProduction</li>
+		</thingCategories>
+		<inspectorTabs>
+			<li>ITab_ContentsGenepackHolder</li>
+		</inspectorTabs>
+		<costList>
+			<Steel>500</Steel>
+			<ComponentIndustrial>14</ComponentIndustrial>
+			<ComponentSpacer>4</ComponentSpacer>
+			<GravlitePanel>20</GravlitePanel>
+		</costList>
+		<constructionSkillPrerequisite>10</constructionSkillPrerequisite>
+		<researchPrerequisites>
+			<li>VGE_CompactWorkspaces</li>
+			<li>ResearchGeneRegister</li>
+		</researchPrerequisites>
+		<designationCategory>Odyssey</designationCategory>
+		<uiOrder>2383</uiOrder>
+		<descriptionHyperlinks>
+			<ThingDef>Genepack</ThingDef>
+			<ThingDef>GeneAssembler</ThingDef>
+		</descriptionHyperlinks>
+		<comps>
+			<li Class="CompProperties_GenepackContainer">
+				<maxCapacity>160</maxCapacity>
+			</li>
+			<li Class="CompProperties_Facility">
+				<maxSimultaneous>100</maxSimultaneous>
+				<maxDistance>12.9</maxDistance>
+			</li>
+		</comps>
+		<modExtensions>
+			<li Class="VEF.Buildings.FacilityExtension">
+				<copyLinksFrom>
+					<li>ThingGeneRegister</li>
+				</copyLinksFrom>
+			</li>
+			<!-- Lets traders see the genepacks stored inside. -->
+			<li Class="VEF.Genes.GeneBankExtension"/>
+		</modExtensions>
+	</ThingDef>
+
+</Defs>

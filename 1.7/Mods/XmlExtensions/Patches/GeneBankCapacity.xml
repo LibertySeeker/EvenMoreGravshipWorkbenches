@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+	<!-- Applies the saved capacities when the game starts. -->
+	<Operation Class="XmlExtensions.UseSetting">
+		<modId>tm4.EvenMoreGravshipWorkbenches</modId>
+		<key>geneArchiveCapacity</key>
+		<defaultValue>48</defaultValue>
+		<apply>
+			<Operation Class="PatchOperationReplace">
+				<xpath>Defs/ThingDef[defName="EMGW_CompactGeneArchive"]/comps/li[@Class="CompProperties_GenepackContainer"]/maxCapacity</xpath>
+				<value>
+					<maxCapacity>{geneArchiveCapacity}</maxCapacity>
+				</value>
+			</Operation>
+		</apply>
+	</Operation>
+
+	<Operation Class="XmlExtensions.UseSetting">
+		<modId>tm4.EvenMoreGravshipWorkbenches</modId>
+		<key>geneRegisterCapacity</key>
+		<defaultValue>160</defaultValue>
+		<apply>
+			<Operation Class="PatchOperationReplace">
+				<xpath>Defs/ThingDef[defName="EMGW_CompactGeneRegister"]/comps/li[@Class="CompProperties_GenepackContainer"]/maxCapacity</xpath>
+				<value>
+					<maxCapacity>{geneRegisterCapacity}</maxCapacity>
+				</value>
+			</Operation>
+		</apply>
+	</Operation>
+
+	<!-- The original gene banks from Oops All Gene Banks. -->
+	<Operation Class="XmlExtensions.UseSetting">
+		<modId>tm4.EvenMoreGravshipWorkbenches</modId>
+		<key>originalGeneArchiveCapacity</key>
+		<defaultValue>24</defaultValue>
+		<apply>
+			<Operation Class="PatchOperationReplace">
+				<xpath>Defs/ThingDef[defName="ThingGeneArchive"]/comps/li[@Class="CompProperties_GenepackContainer"]/maxCapacity</xpath>
+				<value>
+					<maxCapacity>{originalGeneArchiveCapacity}</maxCapacity>
+				</value>
+			</Operation>
+		</apply>
+	</Operation>
+
+	<Operation Class="XmlExtensions.UseSetting">
+		<modId>tm4.EvenMoreGravshipWorkbenches</modId>
+		<key>originalGeneRegisterCapacity</key>
+		<defaultValue>80</defaultValue>
+		<apply>
+			<Operation Class="PatchOperationReplace">
+				<xpath>Defs/ThingDef[defName="ThingGeneRegister"]/comps/li[@Class="CompProperties_GenepackContainer"]/maxCapacity</xpath>
+				<value>
+					<maxCapacity>{originalGeneRegisterCapacity}</maxCapacity>
+				</value>
+			</Operation>
+		</apply>
+	</Operation>
+
+</Patch>

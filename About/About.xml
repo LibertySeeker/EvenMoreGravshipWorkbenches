@@ -3,7 +3,7 @@
 	<name>Even More Gravship Workbenches</name>
 	<author>tm4</author>
 	<packageId>tm4.EvenMoreGravshipWorkbenches</packageId>
-	<description>Adds compact gravship versions of the workbenches from Mechanoid Upgrades: the basic upgrades assembler, the advanced upgrades assembler and the upgrades fabricator.\n\nIf Colony Manager Redux and Vanilla Furniture Expanded are both active, it also adds a compact manager desk.\n\nWith More Linkables, More Multi-Analyzers or Vanilla Furniture Expanded - Production, it adds wall-mounted versions of their cabinets, and compact versions of the kitchen sink cabinet, the techprint-analyzer and the advanced, shard and archo multi-analyzers.</description>
+	<description>Adds compact gravship versions of the workbenches from Mechanoid Upgrades: the basic upgrades assembler, the advanced upgrades assembler and the upgrades fabricator.\n\nIf Colony Manager Redux and Vanilla Furniture Expanded are both active, it also adds a compact manager desk.\n\nWith More Linkables, More Multi-Analyzers or Vanilla Furniture Expanded - Production, it adds wall-mounted versions of their cabinets, and compact versions of the kitchen sink cabinet, the techprint-analyzer and the advanced, shard and archo multi-analyzers.\n\nWith Oops All Gene Banks, it adds gravship versions of the gene archive and gene register with double the capacity. With XML Extensions, the capacity of these and of the originals can be changed in game.</description>
 	<supportedVersions>
 		<li>1.7</li>
 	</supportedVersions>
@@ -44,5 +44,7 @@
 		<li>Happycam.MultiAnalyzers</li>
 		<li>VanillaExpanded.VFEProduction</li>
 		<li>Dubwise.DubsBadHygiene</li>
+		<li>redundant.oopsallgenepacks</li>
+		<li>imranfish.xmlextensions</li>
 	</loadAfter>
 </ModMetaData>
